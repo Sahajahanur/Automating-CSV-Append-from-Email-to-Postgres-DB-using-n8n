@@ -96,6 +96,8 @@ Thanks to the **n8n** community and developers for building an open and extensib
 
 ---
 
-## 💬 Let's Connect
 
-Feel free to [open an issue](https://github.com/yourusername/your-repo/issues) or reach out if you'd like to collaborate or suggest improvements!
+##  📬 Contacts  
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:connectingsrl@gmail.com)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahajahanur-laskar/)
